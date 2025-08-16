@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(6, 6, 46);
+    color: rgb(4, 177, 177);
+    text-align: center;
+    margin-top: 140px;
+}
+input{
+       display: block;
+       text-align: center;
+       justify-content: center;
+       margin-left: 44%;
+}
+button{
+     margin: 20px;
+     gap: 10px;
+     border-radius: 10px ;
+     color: aliceblue;
+     background-color: transparent;
+     border: 2px solid rgb(4, 177, 177) ;
+     height: 30px;
+     width: 60px;
+}
+button:hover{
+background-color: rgb(58, 165, 165);
+}
+p{
+    font-size: 18px;
+    font-weight: 600;
+}
